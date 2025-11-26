@@ -1,2 +1,5 @@
 .venv
-reqirments.txt
+venv
+.idea
+__pycache__
+__init__.py

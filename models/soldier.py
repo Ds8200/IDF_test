@@ -1,14 +1,14 @@
 
 class Soldier:
-    def __init__(self,id_number,first_name,last_name,gender
-                 ,city_of_residence,distance_from_the_base):
-        self.id_number = id_number
-        self.first_name = first_name
-        self.last_name = last_name
-        self.gender = gender
-        self.city_of_residence = city_of_residence
-        self.distance_from_the_base = distance_from_the_base
-        self.placement_status =  "waiting"
+    def __init__(self, id_number: str, first_name: str, last_name: str, gender: str,
+                 city_of_residence: str, distance_from_the_base: str) -> None:
+        self.id_number: str = id_number
+        self.first_name: str = first_name
+        self.last_name: str = last_name
+        self.gender: str = gender
+        self.city_of_residence: str = city_of_residence
+        self.distance_from_the_base: str = distance_from_the_base
+        self.placement_status: str = "waiting"
 
 
 
